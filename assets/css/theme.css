@@ -1,0 +1,97 @@
+/* =============================================
+   CampusP2P — Black & White Theme
+   ============================================= */
+
+/* ---- DARK THEME (default) ---- */
+[data-theme="dark"] {
+  --bg-base:    #000000;
+  --bg-surface: #0a0a0a;
+  --bg-card:    #111111;
+  --bg-card-hover: #181818;
+  --bg-sidebar: #080808;
+  --bg-elevated:#1a1a1a;
+
+  --border:        rgba(255,255,255,0.12);
+  --border-glow:   rgba(255,255,255,0.35);
+  --border-subtle: rgba(255,255,255,0.07);
+
+  /* accent = white-on-dark */
+  --accent:        #ffffff;
+  --accent-dim:    rgba(255,255,255,0.65);
+  --accent-bg:     rgba(255,255,255,0.06);
+  --accent-bg-hover: rgba(255,255,255,0.1);
+
+  /* keep colour names for compatibility but remap to mono */
+  --indigo:       #ffffff;
+  --indigo-light: #e0e0e0;
+  --indigo-dark:  #aaaaaa;
+  --blue:         #d4d4d4;
+  --green:        #a8a8a8;
+  --orange:       #c0c0c0;
+  --pink:         #d0d0d0;
+  --purple:       #b8b8b8;
+  --teal:         #c8c8c8;
+  --red:          #ff6b6b;
+
+  --text-primary:   #f5f5f5;
+  --text-secondary: #888888;
+  --text-muted:     #444444;
+
+  --shadow-card: 0 8px 32px rgba(0,0,0,0.8), 0 1px 0 rgba(255,255,255,0.04) inset;
+  --shadow-glow: 0 0 0 1px rgba(255,255,255,0.2), 0 8px 32px rgba(255,255,255,0.05);
+
+  /* logo gradient: white flash */
+  --logo-grad: linear-gradient(135deg, #ffffff, #888888);
+  --grad-text:  linear-gradient(135deg, #ffffff, #888888);
+  --grad-btn:   linear-gradient(135deg, #1a1a1a, #333333);
+  --grad-hero:  radial-gradient(ellipse at 30% 50%, rgba(255,255,255,0.04), transparent 60%);
+
+  /* scrollbar */
+  --scroll-thumb: #2a2a2a;
+  --scroll-hover: #404040;
+}
+
+/* ---- LIGHT THEME ---- */
+[data-theme="light"] {
+  --bg-base:    #ffffff;
+  --bg-surface: #f8f8f8;
+  --bg-card:    #fafafa;
+  --bg-card-hover: #f0f0f0;
+  --bg-sidebar: #f5f5f5;
+  --bg-elevated:#eeeeee;
+
+  --border:        rgba(0,0,0,0.12);
+  --border-glow:   rgba(0,0,0,0.35);
+  --border-subtle: rgba(0,0,0,0.08);
+
+  --accent:        #000000;
+  --accent-dim:    rgba(0,0,0,0.55);
+  --accent-bg:     rgba(0,0,0,0.05);
+  --accent-bg-hover: rgba(0,0,0,0.09);
+
+  --indigo:       #000000;
+  --indigo-light: #222222;
+  --indigo-dark:  #555555;
+  --blue:         #333333;
+  --green:        #2a2a2a;
+  --orange:       #444444;
+  --pink:         #333333;
+  --purple:       #3a3a3a;
+  --teal:         #3c3c3c;
+  --red:          #cc0000;
+
+  --text-primary:   #111111;
+  --text-secondary: #555555;
+  --text-muted:     #999999;
+
+  --shadow-card: 0 2px 16px rgba(0,0,0,0.08), 0 1px 0 rgba(0,0,0,0.04);
+  --shadow-glow: 0 0 0 1px rgba(0,0,0,0.15), 0 4px 20px rgba(0,0,0,0.08);
+
+  --logo-grad: linear-gradient(135deg, #000000, #555555);
+  --grad-text:  linear-gradient(135deg, #000000, #555555);
+  --grad-btn:   linear-gradient(135deg, #111111, #333333);
+  --grad-hero:  radial-gradient(ellipse at 30% 50%, rgba(0,0,0,0.03), transparent 60%);
+
+  --scroll-thumb: #cccccc;
+  --scroll-hover: #aaaaaa;
+}
